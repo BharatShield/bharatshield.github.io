@@ -69,13 +69,11 @@
     <p class="sub">A shared platform substrate, three pillars that each pair an open-source engine with a multi-vendor console and a small language model, a macro-brain above them, and a 24×7 command floor.</p>
 
     <figure>
-      <img src="assets/architecture.jpg"
-           srcset="assets/architecture-1100.jpg 1100w, assets/architecture.jpg 1376w"
-           sizes="(max-width: 720px) 100vw, 1080px"
-           width="1376" height="768"
-           alt="BharatShield architecture: inputs and telemetry feeds, the GENIE, MINT and NINJA pillars each with an engine, console and model, the MOGOJ macro-brain above them, and the CC2 command centre, over a shared platform substrate.">
+      <img src="assets/architecture.svg"
+           width="1440" height="886"
+           alt="BharatShield architecture: inputs and telemetry feeds, the GENIE, MINT and NINJA pillars each with an engine, a confluence console and a model, the MOGOJ macro-brain above them handing off to the CC2 command floor, over a shared platform substrate.">
       <figcaption>
-        <b>Illustrative architecture.</b> The model layer is model-neutral by decision: no checkpoint is approved for deployment until it passes a licence gate that records the provenance of every base model, teacher and dataset (ADR-0011). Checkpoint names shown in this diagram predate that decision and are not a deployment claim.
+        <b>Generated from the specification.</b> This diagram is built from <code>tools/diagram.json</code> by <code>tools/build_diagram.py</code>, so it moves when the specification moves rather than drifting behind it. Model tiles are model-neutral by decision: no checkpoint is approved for deployment until it passes the licence gate (ADR-0011).
       </figcaption>
     </figure>
 

@@ -1,0 +1,36 @@
+{
+  "title": "BharatShield",
+  "subtitle": "Sovereign AI cyber defence · open source · open standard · open weight",
+  "note": "Model layer is model-neutral: no checkpoint is approved for deployment until it passes the licence gate (ADR-0011).",
+  "apex": [
+    { "name": "MOGOJ", "role": "Macro-brain: cross-pillar correlation and command authority" }
+  ],
+  "floor": [
+    { "name": "CC2", "role": "Command floor: threat canvas, blast radius, human approval" }
+  ],
+  "inputs": [
+    { "name": "Customers", "role": "SOHO, institutions, enterprises, PSUs, CNI" },
+    { "name": "Telemetry", "role": "Identity, fleet, cloud, CERT-In feeds" }
+  ],
+  "pillars": [
+    { "key": "genie", "name": "GENIE", "role": "Endpoint management and security",
+      "engine":  { "name": "GENIE_OSS", "role": "Device engine, agents, policy" },
+      "console": { "name": "GENIE_Dashboard", "role": "Confluence: Intune, Jamf, Hexnode, SOTI" },
+      "model":   { "name": "GENIE-Oracle", "role": "Edge reasoning, advisory only" } },
+    { "key": "mint", "name": "MINT", "role": "IT service management and patching",
+      "engine":  { "name": "MINT_OSS", "role": "Service desk, CMDB, patch rings" },
+      "console": { "name": "MINT_Dashboard", "role": "Confluence: ServiceNow, Jira, Qualys" },
+      "model":   { "name": "MINT-Oracle", "role": "Risk simulation, forecasting" } },
+    { "key": "ninja", "name": "NINJA", "role": "Detection, investigation and response",
+      "engine":  { "name": "NINJA_OSS", "role": "OCSF lakehouse, streaming detection, SOAR" },
+      "console": { "name": "NINJA_Dashboard", "role": "Confluence: Splunk, XDR, QRadar, Elastic" },
+      "model":   { "name": "NINJA-Oracle", "role": "Streaming triage, noise reduction" } }
+  ],
+  "substrate": [
+    { "name": "Identity & policy", "role": "Tenant model, roles, policy inheritance" },
+    { "name": "Data & events", "role": "OCSF contract, asset model, DPDP tokenisation" },
+    { "name": "Trust", "role": "Command signing, audit ledger, listener inventory" },
+    { "name": "Deployment", "role": "Cloud, BYO-cloud, on-prem, air-gapped" }
+  ],
+  "footer": "Specification first · decisions recorded as ADRs · evidence over assertion · AI cannot act alone"
+}

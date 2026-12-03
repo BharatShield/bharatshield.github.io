@@ -25,6 +25,21 @@ Serve locally with any static server:
 python3 -m http.server 8000
 ```
 
+## The architecture diagram
+
+`assets/architecture.svg` is **generated**, not drawn:
+
+```bash
+python3 tools/build_diagram.py      # tools/diagram.json -> assets/architecture.svg
+```
+
+Edit `tools/diagram.json` — names, roles, pillars, substrate tiles — and rerun. The diagram
+then follows the specification instead of drifting behind it. Do not hand-edit the SVG; the
+next build overwrites it.
+
+The generator deliberately cannot express a deployed AI model: model tiles are labelled
+"model-neutral · licence-gated" and carry no checkpoint name (ADR-0011).
+
 ## Content rules
 
 - **Do not state a deployed AI model.** The model layer is model-neutral until a checkpoint

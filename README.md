@@ -40,6 +40,13 @@ next build overwrites it.
 The generator deliberately cannot express a deployed AI model: model tiles are labelled
 "model-neutral · licence-gated" and carry no checkpoint name (ADR-0011).
 
+## Cache busting
+
+Stylesheet and diagram URLs carry a version query (`assets/style.css?v=2`). **Bump the
+number whenever `assets/style.css` changes** — GitHub Pages serves through a CDN, so a
+visitor with a warm cache will otherwise see new markup in old styling. The HTML files
+are revalidated on each load; the CSS is what needs the bump.
+
 ## Content rules
 
 - **Do not state a deployed AI model.** The model layer is model-neutral until a checkpoint

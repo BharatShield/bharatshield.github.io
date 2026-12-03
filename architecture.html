@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Architecture Map — BharatShield</title>
+<meta name="description" content="The BharatShield architecture as a navigable map: platform substrate, three pillars, the macro-brain and the command floor, each linking to its specification and repository.">
+<link rel="icon" href="assets/logo.png">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site">
+  <div class="wrap">
+    <div class="nav">
+      <img src="assets/logo.png" alt="">
+      <span class="brand">BharatShield</span>
+      <nav aria-label="Sections">
+        <a href="index.html">Home</a>
+        <a href="contributors.html">Contributors</a>
+        <a href="index.html#status">Status</a>
+        <a href="https://github.com/BharatShield/docs">Specification</a>
+      </nav>
+    </div>
+    <div class="hero">
+      <div>
+        <p class="tagline">Architecture map</p>
+        <h1>Every component, and where to read it.</h1>
+        <p class="lead">The diagram on the home page is the picture. This is the same architecture as a map — each tile opens the specification that defines it and the repository that will implement it.</p>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<section>
+  <div class="wrap">
+    <div class="note">
+      <b>Repositories are being populated.</b> Specification links resolve today; repository links become live as each repository opens. A link that returns 404 is not a missing component — it is one that has not been published yet.
+    </div>
+
+    <div class="map">
+
+      <div class="mapgroup apex">
+        <h3>Command floor</h3>
+        <p class="role">Where operators actually work, and where consequential actions are approved.</p>
+        <div class="tiles">
+          <div class="tile">
+            <h4>CC2 — Command Centre</h4>
+            <p>A 24×7 cockpit: live threat canvas, blast-radius simulation on a time slider, human approval for actions that cannot be undone.</p>
+            <div class="links">
+              <a href="https://github.com/BharatShield/docs/blob/main/04-mogoj-c2/CC2.md">Specification</a>
+              <a href="https://github.com/BharatShield/cc2-console">Repository</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="mapgroup apex">
+        <h3>Macro-brain</h3>
+        <p class="role">Cross-pillar reasoning and sovereign command authority.</p>
+        <div class="tiles">
+          <div class="tile">
+            <h4>MOGOJ</h4>
+            <p>Correlates endpoint, operational and security signals into one judgement, and holds the approval model that governs action.</p>
+            <div class="links">
+              <a href="https://github.com/BharatShield/docs/blob/main/04-mogoj-c2/MOGOJ.md">Specification</a>
+              <a href="https://github.com/BharatShield/mogoj-c2">Repository</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="mapgroup genie">
+        <h3>GENIE — endpoint</h3>
+        <p class="role">Enrolment, policy, applications, compliance and containment across Android, Apple, Windows, macOS and Linux.</p>
+        <div class="tiles">
+          <div class="tile">
+            <h4>GENIE_OSS — engine</h4>
+            <p>The open-source device management engine: the DPC and cross-OS agents, policy compilation, inventory and command execution.</p>
+            <div class="links">
+              <a href="https://github.com/BharatShield/docs/blob/main/01-pillar1-uem/GENIE_OSS_Spec.md">Specification</a>
+              <a href="https://github.com/BharatShield/genie-oss">Repository</a>
+            </div>
+          </div>
+          <div class="tile">
+            <h4>GENIE_Dashboard — console</h4>
+            <p>The confluence console: one pane of glass over Intune, ManageEngine, Jamf, Hexnode, Workspace ONE and SOTI.</p>
+            <div class="links">
+              <a href="https://github.com/BharatShield/docs/blob/main/01-pillar1-uem/GENIE-Dashboard_Spec.md">Specification</a>
+              <a href="https://github.com/BharatShield/genie-dashboard">Repository</a>
+            </div>
+          </div>
+          <div class="tile">
+            <h4>GENIE-Oracle — model</h4>
+            <p>Edge reasoning over process lineage and policy translation. Model-neutral: deterministic rules until a checkpoint passes the licence gate.</p>
+            <div class="links">
+              <a href="https://github.com/BharatShield/docs/blob/main/01-pillar1-uem/GENIE-Oracle_Spec.md">Specification</a>
+              <a href="https://github.com/BharatShield/genie-oracle">Repository</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="mapgroup mint">
+        <h3>MINT — operations</h3>
+        <p class="role">ITIL 4 service management, configuration data and multi-OS patching.</p>
+        <div class="tiles">
+          <div class="tile">
+            <h4>MINT_OSS — engine</h4>
+            <p>Service desk, CMDB and patch orchestration, with risk-scored deployment rings and validated auto-closure.</p>
+            <div class="links">
+              <a href="https://github.com/BharatShield/docs/blob/main/02-pillar2-itsm/MINT_OSS_Spec.md">Specification</a>
+              <a href="https://github.com/BharatShield/mint-oss">Repository</a>
+            </div>
+          </div>
+          <div class="tile">
+            <h4>MINT_Dashboard — console</h4>
+            <p>The confluence console over ServiceNow, Jira, Freshservice, Helix, Qualys, Tenable and Rapid7.</p>
+            <div class="links">
+              <a href="https://github.com/BharatShield/docs/blob/main/02-pillar2-itsm/MINT-Dashboard_Spec.md">Specification</a>
+              <a href="https://github.com/BharatShield/mint-dashboard">Repository</a>
+            </div>
+          </div>
+          <div class="tile">
+            <h4>MINT-Oracle — model</h4>
+            <p>Patch crash-risk simulation, runbook synthesis and service-level forecasting, advisory only.</p>
+            <div class="links">
+              <a href="https://github.com/BharatShield/docs/blob/main/02-pillar2-itsm/MINT-Oracle_Spec.md">Specification</a>
+              <a href="https://github.com/BharatShield/mint-oracle">Repository</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="mapgroup ninja">
+        <h3>NINJA — security</h3>
+        <p class="role">Detection, investigation and response at national scale.</p>
+        <div class="tiles">
+          <div class="tile">
+            <h4>NINJA_OSS — engine</h4>
+            <p>An OCSF log lakehouse with streaming detection and native SOAR execution, under human approval.</p>
+            <div class="links">
+              <a href="https://github.com/BharatShield/docs/blob/main/03-pillar3-siem/NINJA_OSS_Spec.md">Specification</a>
+              <a href="https://github.com/BharatShield/ninja-oss">Repository</a>
+            </div>
+          </div>
+          <div class="tile">
+            <h4>NINJA_Dashboard — console</h4>
+            <p>The confluence console over Splunk, Microsoft XDR, QRadar, Elastic, CrowdStrike and SentinelOne.</p>
+            <div class="links">
+              <a href="https://github.com/BharatShield/docs/blob/main/03-pillar3-siem/NINJA-Dashboard_Spec.md">Specification</a>
+              <a href="https://github.com/BharatShield/ninja-dashboard">Repository</a>
+            </div>
+          </div>
+          <div class="tile">
+            <h4>NINJA-Oracle — model</h4>
+            <p>Streaming triage and noise reduction, with natural-language and SQL storyboards for analysts.</p>
+            <div class="links">
+              <a href="https://github.com/BharatShield/docs/blob/main/03-pillar3-siem/NINJA-Oracle_Spec.md">Specification</a>
+              <a href="https://github.com/BharatShield/ninja-oracle">Repository</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="mapgroup">
+        <h3>Platform substrate</h3>
+        <p class="role">The standards every module inherits. Nothing above this line may contradict what is below it.</p>
+        <div class="tiles">
+          <div class="tile">
+            <h4>Identity &amp; policy</h4>
+            <p>Tenant model, role separation, and the policy inheritance rules that resolve conflicts deterministically.</p>
+            <div class="links">
+              <a href="https://github.com/BharatShield/docs/blob/main/00-foundation/Policy-Framework.md">Policy framework</a>
+              <a href="https://github.com/BharatShield/docs/blob/main/00-foundation/Platform-Architecture.md">Platform</a>
+            </div>
+          </div>
+          <div class="tile">
+            <h4>Data &amp; events</h4>
+            <p>The OCSF event contract, the asset model, and the tokenisation standard for personal data.</p>
+            <div class="links">
+              <a href="https://github.com/BharatShield/docs/blob/main/00-foundation/OCSF-Extensions.md">OCSF</a>
+              <a href="https://github.com/BharatShield/docs/blob/main/00-foundation/DPDP-Tokenization.md">DPDP tokenisation</a>
+            </div>
+          </div>
+          <div class="tile">
+            <h4>Trust &amp; deployment</h4>
+            <p>Command signing, the audit ledger, the listener inventory, and the deployment topologies from cloud to air-gapped.</p>
+            <div class="links">
+              <a href="https://github.com/BharatShield/docs/blob/main/00-foundation/Cryptographic-Signing.md">Signing</a>
+              <a href="https://github.com/BharatShield/docs/blob/main/00-foundation/Deployment-Models.md">Deployment</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <p style="margin-top:30px"><a href="index.html">← Back to the overview</a> · <a href="contributors.html">Charter volunteers</a></p>
+  </div>
+</section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap row">
+    <a href="index.html">Home</a>
+    <a href="contributors.html">Contributors</a>
+    <a href="https://github.com/BharatShield/docs">Specification</a>
+    <a href="https://github.com/BharatShield">All repositories</a>
+    <a href="https://github.com/BharatShield/.github/blob/main/LICENSE">MIT licence</a>
+    <span>Built for digital sovereignty. Managed as code.</span>
+  </div>
+</footer>
+
+</body>
+</html>

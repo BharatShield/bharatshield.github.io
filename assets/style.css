@@ -15,7 +15,11 @@ a:hover{text-decoration:underline}
 
 header.site{background:linear-gradient(160deg,var(--ink) 0%,#12233d 60%,#0d1b30 100%);color:#fff;padding:22px 0 64px}
 .nav{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
-.nav img{width:40px;height:40px;border-radius:8px}
+.nav img{width:40px;height:40px;border-radius:8px;display:block}
+.nav .home{display:flex;align-items:center;gap:12px;text-decoration:none;border-radius:8px}
+.nav .home:hover .brand{color:#fff}
+.nav .home:focus-visible{outline:2px solid #7ea6f5;outline-offset:4px}
+.nav .home .brand{transition:color .15s}
 .nav .brand{font-weight:700;letter-spacing:.2px;font-size:18px;color:#fff}
 .nav nav{margin-left:auto;display:flex;gap:20px;flex-wrap:wrap}
 .nav nav a{color:#c7d4e6;font-size:14px}

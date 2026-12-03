@@ -8,10 +8,17 @@ profile lives in [`BharatShield/.github`](https://github.com/BharatShield/.githu
 
 ## Pages
 
-| Page | Purpose |
-| :--- | :--- |
-| `index.html` | Landing page — what BharatShield is, the architecture, how it is built, current status |
-| `contributors.html` | The charter volunteers, listed alphabetically with equal standing |
+| URL | File | Purpose |
+| :--- | :--- | :--- |
+| `/` | `index.html` | Landing page — what BharatShield is, the architecture, how it is built, current status |
+| `/architecture/` | `architecture/index.html` | The architecture as a navigable map, each tile linking to its specification |
+| `/contributors/` | `contributors/index.html` | The charter volunteers, alphabetical, equal standing |
+| any missing path | `404.html` | Not-found page, links back to the overview |
+
+**Clean URLs.** Each page lives in its own directory as `index.html`, so the address bar
+shows `/contributors/` rather than `/contributors.html`. All internal links and asset
+references are **root-absolute** (`/assets/…`, `/contributors/`) so they resolve correctly
+from any depth. Adding a page means adding `<name>/index.html` and linking to `/<name>/`.
 
 ## Editing
 
@@ -19,10 +26,11 @@ Plain HTML and one stylesheet (`assets/style.css`). No build step, no framework,
 **no external CDN** — a site about digital sovereignty should not depend on a third-party
 script host to render.
 
-Serve locally with any static server:
+Serve locally from the repository root — the root-absolute paths will not resolve from
+`file://`:
 
 ```bash
-python3 -m http.server 8000
+python3 -m http.server 8000     # then open http://localhost:8000/
 ```
 
 ## The architecture diagram

@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BharatShield — Sovereign AI Cyber Defence for India's Critical Infrastructure</title>
+<meta name="description" content="BharatShield is an indigenous Digital Public Good: an open-source, open-standard, open-weight AI cybersecurity architecture for India's critical national infrastructure.">
+<meta property="og:title" content="BharatShield — Sovereign AI Cyber Defence">
+<meta property="og:description" content="Open source, open standard, open weight. An indigenous defence architecture for India's critical national infrastructure.">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/logo.png">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site">
+  <div class="wrap">
+    <div class="nav">
+      <img src="assets/logo.png" alt="">
+      <span class="brand">BharatShield</span>
+      <nav aria-label="Sections">
+        <a href="#what">What it is</a>
+        <a href="#architecture">Architecture</a>
+        <a href="#built">How it is built</a>
+        <a href="#status">Status</a>
+        <a href="contributors.html">Contributors</a>
+        <a href="https://github.com/BharatShield/docs">Specification</a>
+      </nav>
+    </div>
+
+    <div class="hero">
+      <div>
+        <p class="tagline">Open source · Open standard · Open weight · MIT</p>
+        <h1>Sovereign cyber defence for India's critical national infrastructure.</h1>
+        <p class="lead">BharatShield is an indigenous Digital Public Good — an AI cybersecurity architecture for the departments, utilities and enterprises that carry everyday public life. It replaces a patchwork of proprietary tools that do not interoperate, cannot be audited, and keep their telemetry outside the country.</p>
+        <div class="cta">
+          <a class="btn primary" href="https://github.com/BharatShield/docs">Read the specification</a>
+          <a class="btn ghost" href="#architecture">See the architecture</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<section id="what">
+  <div class="wrap">
+    <h2>What it is</h2>
+    <p class="sub">One platform, three security pillars, an AI layer above them, and a command floor where operators actually work.</p>
+    <div class="grid two">
+      <div class="card">
+        <h3><span class="dot apex"></span>Built to be owned, not rented</h3>
+        <p>Every layer is specified before it is written, and every decision is recorded. The country can inspect the design, operate the system itself, and keep its telemetry at home.</p>
+      </div>
+      <div class="card">
+        <h3><span class="dot apex"></span>Built for the public systems that matter</h3>
+        <p>Education, healthcare, public distribution, and the departments and utilities that run them — the systems where a security failure is measured in disrupted public services, not lost revenue.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="architecture">
+  <div class="wrap">
+    <h2>The architecture</h2>
+    <p class="sub">A shared platform substrate, three pillars that each pair an open-source engine with a multi-vendor console and a small language model, a macro-brain above them, and a 24×7 command floor.</p>
+
+    <figure>
+      <img src="assets/architecture.jpg"
+           srcset="assets/architecture-1100.jpg 1100w, assets/architecture.jpg 1376w"
+           sizes="(max-width: 720px) 100vw, 1080px"
+           width="1376" height="768"
+           alt="BharatShield architecture: inputs and telemetry feeds, the GENIE, MINT and NINJA pillars each with an engine, console and model, the MOGOJ macro-brain above them, and the CC2 command centre, over a shared platform substrate.">
+      <figcaption>
+        <b>Illustrative architecture.</b> The model layer is model-neutral by decision: no checkpoint is approved for deployment until it passes a licence gate that records the provenance of every base model, teacher and dataset (ADR-0011). Checkpoint names shown in this diagram predate that decision and are not a deployment claim.
+      </figcaption>
+    </figure>
+
+    <div class="grid three" style="margin-top:26px">
+      <div class="card">
+        <h3><span class="dot genie"></span>GENIE</h3>
+        <p>Endpoint management and security: enrolment, policy, applications, compliance and containment across Android, Apple, Windows, macOS and Linux.</p>
+        <p class="mods">Engine · Console · Edge model</p>
+      </div>
+      <div class="card">
+        <h3><span class="dot mint"></span>MINT</h3>
+        <p>ITIL 4 service desk, configuration management database and multi-OS patch management, with risk-scored deployment rings.</p>
+        <p class="mods">Engine · Console · Model</p>
+      </div>
+      <div class="card">
+        <h3><span class="dot ninja"></span>NINJA</h3>
+        <p>Security information and event management: an OCSF log lakehouse, streaming detection, and SOAR execution with human approval.</p>
+        <p class="mods">Engine · Console · Model</p>
+      </div>
+      <div class="card">
+        <h3><span class="dot apex"></span>MOGOJ</h3>
+        <p>Cross-pillar correlation and sovereign command authority — the macro-brain that reasons across endpoint, operations and security signals together.</p>
+        <p class="mods">Apex reasoning layer</p>
+      </div>
+      <div class="card">
+        <h3><span class="dot apex"></span>CC2</h3>
+        <p>The 24×7 command cockpit: a live threat canvas, blast-radius simulation on a time slider, and human approval for consequential actions.</p>
+        <p class="mods">Operations floor</p>
+      </div>
+      <div class="card">
+        <h3><span class="dot apex"></span>The consoles</h3>
+        <p>The pillar consoles are not replacements for the tools an organisation already runs. They are the confluence layer that lets Intune, ServiceNow and Splunk be seen through one pane of glass.</p>
+        <p class="mods">Multi-vendor by design</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="built">
+  <div class="wrap">
+    <h2>How it is built</h2>
+    <p class="sub">The method is the point. A sovereign system that cannot show its reasoning is not sovereign.</p>
+    <ul class="clean">
+      <li><b>Specification first</b><span>Every capability is written as a contract — behaviour, protocol, data shape, failure mode, acceptance criterion and test vector — before code exists.</span></li>
+      <li><b>Decisions are recorded</b><span>Architectural choices go through a written RFC and are settled by an Architecture Decision Record, so the reasoning survives the people who made it.</span></li>
+      <li><b>Evidence over assertion</b><span>A traceability matrix links each requirement to its design, task and verification evidence, and a gate checks the documents for consistency on every change.</span></li>
+      <li><b>AI that cannot act alone</b><span>No AI output executes an action, closes a ticket, approves a change or alters policy on its own. Models are admitted through a licence gate, so the platform can state its lawful basis rather than assume it.</span></li>
+    </ul>
+  </div>
+</section>
+
+<section id="status">
+  <div class="wrap">
+    <h2>Where it stands</h2>
+    <p class="sub">Stated plainly, because a public project should be readable about its own state.</p>
+    <div class="status">
+      <div class="stat"><b>Specification</b><span>Module 01 is at a frozen, gate-verified baseline. The remaining modules are earlier in the same process.</span></div>
+      <div class="stat"><b>Implementation</b><span>The code repositories are being populated. They are not yet usable software.</span></div>
+      <div class="stat"><b>AI models</b><span>No checkpoint is approved for deployment. The models are model-neutral by design and run deterministic rules until one passes the licence gate.</span></div>
+      <div class="stat"><b>Licence</b><span>MIT. Third-party platform programmes are governed by their own terms.</span></div>
+    </div>
+    <div class="note" style="margin-top:22px">
+      <b>Research project.</b> BharatShield has not planned or published any commercial agenda. Derivatives are welcome as long as they help Bharat.
+    </div>
+  </div>
+</section>
+
+<section id="start">
+  <div class="wrap">
+    <h2>Start here</h2>
+    <p class="sub">The specification is the artefact of record. Everything else follows from it.</p>
+    <div class="grid two">
+      <div class="card">
+        <h3>Read the blueprint</h3>
+        <p><a href="https://github.com/BharatShield/docs/blob/main/Vision.md">Vision.md</a> — the reasoning and the architecture.<br>
+           <a href="https://github.com/BharatShield/docs/blob/main/README.md">README.md</a> — how the repository is organised.</p>
+      </div>
+      <div class="card">
+        <h3>Go to a module</h3>
+        <p><a href="https://github.com/BharatShield/docs/blob/main/01-pillar1-uem/GENIE_OSS_Spec.md">GENIE_OSS</a> — the first frozen module, as a worked example of the depth.<br>
+           <a href="https://github.com/BharatShield/docs/tree/main/governance/adr">Decision records</a> — every architectural choice, written down.</p>
+      </div>
+    </div>
+    <p style="margin-top:22px"><a href="contributors.html"><b>Meet the charter volunteers →</b></a></p>
+  </div>
+</section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap row">
+    <a href="https://github.com/BharatShield/docs">Specification</a>
+    <a href="contributors.html">Contributors</a>
+    <a href="https://github.com/BharatShield">All repositories</a>
+    <a href="https://github.com/BharatShield/.github/blob/main/LICENSE">MIT licence</a>
+    <span>Built for digital sovereignty. Managed as code.</span>
+  </div>
+</footer>
+
+</body>
+</html>

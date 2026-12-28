@@ -4,7 +4,8 @@ The public site for **BharatShield** — served at <https://bharatshield.github.
 
 This repository holds the website only. The specification lives in
 [`BharatShield/docs`](https://github.com/BharatShield/docs), and the organisation
-profile lives in [`BharatShield/.github`](https://github.com/BharatShield/.github).
+profile lives in [`BharatShield/.github`](https://github.com/BharatShield/.github). Weights and adapters are published at
+[`huggingface.co/bharatshield`](https://huggingface.co/bharatshield).
 
 ## Pages
 
